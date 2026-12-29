@@ -94,4 +94,4 @@ Jest 검증 59개 통과, 측정 범위 라인 100%·분기 98.39%. 현재 결�
 - [Figma 디자인·기획](https://www.figma.com/design/VHM0w7IBWLaaCJp0l9Mkff/certicos-Books?node-id=18-608)
 - [Kakao 도서 검색 공식 문서](https://developers.kakao.com/docs/ko/daum-search/dev-guide#search-book)
 
-AI 보조로 작성했으며 과제 안내에 따라 제출 전 코드 이해·검토가 필요합니다. 로컬 구현만 수행했으며 외부 제출·배포는 하지 않았습니다.
+AI 보조로 작성했으며 과제 안내에 따라 제출 전 코드 이해·검토가 필요합니다. 사용자 요청으로 GitHub 공개 저장소에 소스를 업로드했습니다. 실행 서버 배포나 과제 제출은 수행하지 않았습니다.

@@ -8,7 +8,8 @@ Figma 디자인·기획과 실제 Kakao 키 기반 도서 검색을 구현한다
 - 표시 이름·메타데이터·화면 로고와 npm 패키지 kakao-book 반영. 실제 .env.local 값을 공백으로 변경하고 Git 제외 확인. 공개 .env.example도 공백.
 - 업로드 후보에서 기존 API 키 문자열이 없음을 확인. .next/node_modules/.qa/.swc/실제 환경 파일 제외. Git main 최초 초기화; 원격 저장소는 granen32/kakao-book 이름이 비어 있음을 확인.
 - 키 없는 상태로 npm run verify 종료0(타입·린트·Jest59개·빌드). 실제 Chrome의 새 제목/로고·키 설정 안내·API503 확인. npm run test:smoke 종료0(503·400·샘플 없음). qa/screenshots/desktop-keyless.png 생성.
-- 이전 실제 API QA45개는 이름 변경·키 제거 전 이력으로 구분. 공개 업로드 준비 완료, 원격 확인 후 저장소 링크 보고.
+- 이전 실제 API QA45개는 이름 변경·키 제거 전 이력으로 구분.
+- GitHub https://github.com/granen32/kakao-book 공개 저장소 생성 및 main 업로드 완료. 연결 도구로 visibility=public 확인, 원격 main과 로컬 커밋 일치 확인. .env.local은 공백이며 추적되지 않음. 로컬 실행은 키 없는 프로덕션 서버3100.
 
 ## 이전 작업: Figma 프로퍼티 기준 px·폰트 적용
 - 사용자 최신 지시: 원본 API 접근을 요구하지 않고 브라우저 프로퍼티 패널로 진행한다. 공유/복제본은 작업 조건이 아니다.
