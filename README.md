@@ -14,7 +14,7 @@ Copy-Item -LiteralPath .env.example -Destination .env.local
 npm run dev
 ```
 
-주소: http://127.0.0.1:3100
+http://localhost:3000
 
 `.env.local`의 `KAKAO_REST_API_KEY`에 **Kakao REST API 키**를 직접 입력하고 서버를 재시작하세요. 기존 `.env.local`이 있으면 복사 명령으로 덮어쓰지 말고 해당 값만 편집하세요.
 
@@ -84,7 +84,7 @@ npm run test:smoke
 
 `verify`는 타입 → 린트 → Jest/커버리지 → 프로덕션 빌드를 순서대로 실행하고 실패 시 중단합니다. 커버리지 하한은 라인/문장 80%, 분기 70%, 함수 80%입니다. 측정 대상은 공통 모듈·도서 유틸·컴포넌트·컨트롤러이며, 전체 Next.js 프레임워크나 서버 페이지의 100% 검증을 뜻하지 않습니다. 비동기 서버 페이지는 실제 브라우저로 검증합니다. 하네스는 [AGENTS.md](AGENTS.md), [.ai/RULES.md](.ai/RULES.md), [.ai/PLAN.md](.ai/PLAN.md), [.ai/MEMORY.md](.ai/MEMORY.md)로 구성됩니다.
 
-브라우저 QA는 설치된 Google Chrome과 유효한 `.env.local` 키가 필요합니다. 3102 포트에서 프로덕션 서버를 자동 실행·종료하며, 실행 중인 개발 서버(3100)는 유지합니다. 키 오류 검증은 3103 포트를 사용합니다. 정상 검색은 실제 Kakao 응답만 사용하고 429·네트워크 끊김·표지 실패만 테스트 내부에서 주입합니다. 모바일·태블릿은 Chrome 화면/터치 에뮬레이션이며 실제 iOS·Safari 검증을 의미하지 않습니다. 결과 HTML은 `.qa/report/index.html`, 화면 캡처는 `qa/screenshots/`에 저장합니다.
+브라우저 QA는 설치된 Google Chrome과 유효한 `.env.local` 키가 필요합니다. 3102 포트에서 프로덕션 서버를 자동 실행·종료하며, 실행 중인 개발 서버(3000)는 유지합니다. 키 오류 검증은 3103 포트를 사용합니다. 정상 검색은 실제 Kakao 응답만 사용하고 429·네트워크 끊김·표지 실패만 테스트 내부에서 주입합니다. 모바일·태블릿은 Chrome 화면/터치 에뮬레이션이며 실제 iOS·Safari 검증을 의미하지 않습니다. 결과 HTML은 `.qa/report/index.html`, 화면 캡처는 `qa/screenshots/`에 저장합니다.
 
 Jest 검증 59개 통과, 측정 범위 라인 100%·분기 98.39%. 현재 결과는 [QA 결과](qa/QA.md)와 [.ai/PLAN.md](.ai/PLAN.md)를 확인하세요. 사용자 지정에 따라 브라우저 Figma 프로퍼티에서 확인한 px·폰트·그림자를 Tailwind 토큰으로 적용하고 원본 빈 결과 PNG를 사용했습니다. 화면별 인스턴스 차이, 측정값과 색상 보정 등 한계는 [프로퍼티 대조표](qa/FIGMA-MEASUREMENTS.md)에 기록했습니다. 원본 API 접근이나 추가 공유는 작업 조건이 아닙니다.
 

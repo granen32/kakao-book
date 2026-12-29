@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-const base = process.env.BOOKS_SMOKE_URL || 'http://127.0.0.1:3100';
+const base = process.env.BOOKS_SMOKE_URL || 'http://localhost:3000';
 async function request(params) {
   const response = await fetch(`${base}/api/books?${new URLSearchParams(params)}`, { signal: AbortSignal.timeout(15000) });
   return { status: response.status, data: await response.json() };

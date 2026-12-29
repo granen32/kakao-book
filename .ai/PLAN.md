@@ -3,6 +3,11 @@
 ## 목표
 Figma 디자인·기획과 실제 Kakao 키 기반 도서 검색을 구현한다. AssetFlow의 feature/controller/core 분리만 참고하고, 로컬 하네스와 검증을 제공한다.
 
+## 현재 실행
+- 사용자 요청으로 dev/start의 고정 hostname 옵션을 제거하고3000포트로 변경. README와 smoke 기본 URL은 http://localhost:3000.
+- 기존3100 서버를 종료하고 npm run dev로3000 개발 서버 실행. HTTP200·KAKAO BOOK 렌더와 smoke(키 공백503·입력400·샘플 없음) 통과. API 키 공백 상태 유지.
+- GitHub granen32/kakao-book의 main에 실행 설정 변경 반영.
+
 ## 현재 작업: KAKAO BOOK 공개 저장소 업로드
 - 사용자 요청: 프로젝트 이름 KAKAO BOOK, GitHub 공개 저장소, API 키 공백.
 - 표시 이름·메타데이터·화면 로고와 npm 패키지 kakao-book 반영. 실제 .env.local 값을 공백으로 변경하고 Git 제외 확인. 공개 .env.example도 공백.

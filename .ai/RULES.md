@@ -2,7 +2,7 @@
 
 ## 명령
 - Node.js 22 이상. npm ci → .env.local에 KAKAO_REST_API_KEY 설정 → npm run dev.
-- http://127.0.0.1:3100, 루프백 바인딩.
+- http://localhost:3000. dev/start는 고정 hostname 옵션 없이3000포트 사용. QA 격리 서버는 기존3102/3103 유지.
 - npm run typecheck: TypeScript. npm run lint: ESLint 경고도 실패.
 - npm test: Jest/Testing Library 단위·컴포넌트·API 계약 테스트. npm run test:watch는 감시 실행.
 - npm run test:coverage: V8 커버리지. 공통/도서 유틸/컴포넌트/컨트롤러의 라인·문장 80%, 함수 80%, 분기 70% 미만이면 실패. 결과 .qa/coverage.
