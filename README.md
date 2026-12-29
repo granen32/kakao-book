@@ -88,10 +88,4 @@ npm run test:smoke
 
 Jest 검증 59개 통과, 측정 범위 라인 100%·분기 98.39%. 현재 결과는 [QA 결과](qa/QA.md)와 [.ai/PLAN.md](.ai/PLAN.md)를 확인하세요. 사용자 지정에 따라 브라우저 Figma 프로퍼티에서 확인한 px·폰트·그림자를 Tailwind 토큰으로 적용하고 원본 빈 결과 PNG를 사용했습니다. 화면별 인스턴스 차이, 측정값과 색상 보정 등 한계는 [프로퍼티 대조표](qa/FIGMA-MEASUREMENTS.md)에 기록했습니다. 원본 API 접근이나 추가 공유는 작업 조건이 아닙니다.
 
-## 참고 자료
-
-- [Notion 과제](https://short-freckle-851.notion.site/42aed36c39ba467abf56728bb822dcdd)
-- [Figma 디자인·기획](https://www.figma.com/design/VHM0w7IBWLaaCJp0l9Mkff/certicos-Books?node-id=18-608)
-- [Kakao 도서 검색 공식 문서](https://developers.kakao.com/docs/ko/daum-search/dev-guide#search-book)
-
 AI 보조로 작성했으며 과제 안내에 따라 제출 전 코드 이해·검토가 필요합니다. 사용자 요청으로 GitHub 공개 저장소에 소스를 업로드했습니다. 실행 서버 배포나 과제 제출은 수행하지 않았습니다.
