@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/noto-sans-kr';
+
+@theme {
+  --color-brand: #3268d4;
+  --color-brand-hover: #295ab8;
+  --color-accent: #4880ee;
+  --color-ink: #353c49;
+  --color-muted: #626a78;
+  --color-surface: #f2f3f5;
+  --color-search-surface: #f2f4f6;
+  --color-title: #1a1e27;
+  --color-line: #e8e8e8;
+  --font-sans: 'Noto Sans KR Variable', 'Noto Sans KR', sans-serif;
+  --text-logo: 24px;
+  --text-logo--line-height: 24px;
+  --text-nav: 20px;
+  --text-nav--line-height: 20px;
+  --text-book-title: 18px;
+  --text-book-title--line-height: 18px;
+  --text-book-detail-title: 18px;
+  --text-book-detail-title--line-height: 26px;
+  --text-book-section-title: 14px;
+  --text-book-section-title--line-height: 26px;
+  --text-book-author: 14px;
+  --text-book-author--line-height: 14px;
+  --text-book-description: 10px;
+  --text-book-description--line-height: 16px;
+  --text-book-action: 16px;
+  --text-book-action--line-height: 16px;
+  --text-search-title: 22px;
+  --text-search-title--line-height: 24px;
+  --font-weight-figma-logo: 700;
+  --font-weight-figma-nav: 500;
+  --spacing-library: 960px;
+  --spacing-header: 80px;
+  --spacing-section-top: 108px;
+  --spacing-logo: 207px;
+  --spacing-search-panel: 568px;
+  --spacing-search-inset: 36px;
+  --spacing-advanced-panel: 360px;
+  --spacing-advanced-height: 160px;
+  --spacing-book-row: 100px;
+  --spacing-book-detail: 344px;
+  --spacing-detail-cover: 210px;
+  --spacing-search-field: 480px;
+  --radius-search: 100px;
+  --shadow-advanced: 0 4px 14px 6px rgb(151 151 151 / 15%);
+  --color-navigation: #3a3a3a;
+  --breakpoint-tablet: 43.75rem;
+  --breakpoint-wide: 68.75rem;
+}
+
+@layer base {
+  body { @apply bg-white font-sans text-ink; font-synthesis: none; }
+  button { @apply cursor-pointer; }
+  button:disabled { @apply cursor-not-allowed opacity-50; }
+  button, a, input, select { -webkit-tap-highlight-color: transparent; }
+  :is(button, a, input, select):focus-visible {
+    @apply outline-2 outline-offset-4 outline-brand;
+  }
+}
